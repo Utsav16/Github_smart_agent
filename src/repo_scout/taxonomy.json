@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "note": "The map of AI skills repo-scout uses to search, to weigh job demand, and to avoid repeating a lesson. 'topics' are GitHub topic slugs. 'job_patterns' are case-insensitive regular expressions counted in job posts. Edit freely; copy this file to the project root as taxonomy.json to override it.",
+  "skills": [
+    {
+      "id": "rag",
+      "name": "Retrieval-augmented generation",
+      "area": "LLM applications",
+      "about": "Grounding model answers in your own documents: chunking, retrieval, reranking, citations.",
+      "topics": ["rag", "retrieval-augmented-generation"],
+      "job_patterns": ["\\brag\\b", "retrieval[- ]augmented"]
+    },
+    {
+      "id": "agents",
+      "name": "LLM agents and tool use",
+      "area": "LLM applications",
+      "about": "Models that plan, call tools and work in loops; orchestration, state, multi-agent systems.",
+      "topics": ["ai-agents", "agents", "multi-agent"],
+      "job_patterns": ["\\bagentic\\b", "\\bagents\\b", "\\b(ai|llm) agent\\b", "multi-agent"]
+    },
+    {
+      "id": "mcp",
+      "name": "Tool protocols (MCP)",
+      "area": "LLM applications",
+      "about": "Connecting models to tools and data through the Model Context Protocol: servers, clients, auth.",
+      "topics": ["mcp", "model-context-protocol", "mcp-server"],
+      "job_patterns": ["\\bmcp\\b", "model context protocol"]
+    },
+    {
+      "id": "prompt-engineering",
+      "name": "Prompt, context and structured-output engineering",
+      "area": "LLM applications",
+      "about": "Designing prompts and context, getting reliable structured output, programmatic prompt optimisation.",
+      "topics": ["prompt-engineering", "structured-output", "context-engineering"],
+      "job_patterns": ["prompt (engineering|design)", "context engineering", "structured outputs?"]
+    },
+    {
+      "id": "llm-evals",
+      "name": "Evaluating LLM systems",
+      "area": "LLM quality",
+      "about": "Measuring whether an LLM system works: test sets, graders, regression suites, benchmarks.",
+      "topics": ["llm-evaluation", "evals", "llm-eval"],
+      "job_patterns": ["\\bevals?\\b", "llm evaluation", "evaluation (framework|harness|pipeline)s?"]
+    },
+    {
+      "id": "guardrails",
+      "name": "Guardrails, safety and LLM security",
+      "area": "LLM quality",
+      "about": "Keeping LLM systems safe: input and output checks, prompt-injection defence, red teaming.",
+      "topics": ["guardrails", "llm-security", "prompt-injection", "red-teaming"],
+      "job_patterns": ["guardrails?", "prompt injection", "red[- ]team", "ai safety", "llm security"]
+    },
+    {
+      "id": "llm-observability",
+      "name": "LLM observability and LLMOps",
+      "area": "LLM quality",
+      "about": "Tracing, logging, cost and latency tracking, and feedback loops for LLM apps in production.",
+      "topics": ["llmops", "llm-observability"],
+      "job_patterns": ["\\bllmops\\b", "(llm|ai|agent|model) (observability|monitoring|tracing)"]
+    },
+    {
+      "id": "vector-search",
+      "name": "Embeddings and vector search",
+      "area": "Search and retrieval",
+      "about": "Embedding models, vector indexes, approximate nearest-neighbour search, hybrid search.",
+      "topics": ["vector-database", "vector-search", "embeddings", "semantic-search"],
+      "job_patterns": ["vector (database|db|search|store)s?", "\\bembeddings?\\b", "semantic search", "\\bpgvector\\b"]
+    },
+    {
+      "id": "knowledge-graphs",
+      "name": "Knowledge graphs and graph retrieval",
+      "area": "Search and retrieval",
+      "about": "Building and querying knowledge graphs, and using graph structure to improve retrieval.",
+      "topics": ["knowledge-graph", "graphrag", "graph-rag"],
+      "job_patterns": ["knowledge graphs?", "graph ?rag", "\\bneo4j\\b", "graph databases?"]
+    },
+    {
+      "id": "recsys",
+      "name": "Recommendation and ranking",
+      "area": "Search and retrieval",
+      "about": "Recommender systems, learning to rank, personalisation.",
+      "topics": ["recommender-system", "recommendation-system", "learning-to-rank"],
+      "job_patterns": ["recommend(er|ation) (system|engine)s?", "\\brecsys\\b", "\\branking\\b", "personali[sz]ation"]
+    },
+    {
+      "id": "fine-tuning",
+      "name": "Fine-tuning and adapting models",
+      "area": "Model engineering",
+      "about": "Adapting pretrained models: full fine-tuning, LoRA and other adapters, data preparation, distillation.",
+      "topics": ["fine-tuning", "lora", "peft"],
+      "job_patterns": ["fine[- ]?tun(e|ed|ing)", "\\blora\\b", "\\bpeft\\b", "distillation"]
+    },
+    {
+      "id": "model-internals",
+      "name": "Deep learning and model internals",
+      "area": "Model engineering",
+      "about": "How models work inside: transformer architecture, training loops, tokenisers, built from scratch.",
+      "topics": ["transformer", "language-model", "from-scratch"],
+      "job_patterns": ["\\bpytorch\\b", "\\bjax\\b", "deep learning", "(model|transformer) architectures?"]
+    },
+    {
+      "id": "inference-serving",
+      "name": "Inference optimisation and model serving",
+      "area": "Model engineering",
+      "about": "Running models fast and cheaply: serving engines, batching, quantisation, GPU use.",
+      "topics": ["llm-inference", "model-serving", "quantization", "inference"],
+      "job_patterns": ["\\binference\\b", "model serving", "\\bvllm\\b", "\\btensorrt\\b", "\\bonnx\\b", "quanti[sz]ation"]
+    },
+    {
+      "id": "on-device-ai",
+      "name": "On-device and edge AI",
+      "area": "Model engineering",
+      "about": "Running models on phones, laptops and embedded devices.",
+      "topics": ["on-device-ai", "edge-ai", "tinyml"],
+      "job_patterns": ["on[- ]device", "edge (ai|ml|inference)", "\\btinyml\\b", "embedded (ml|ai)"]
+    },
+    {
+      "id": "interpretability",
+      "name": "Interpretability and explainability",
+      "area": "Model engineering",
+      "about": "Understanding why a model produces its output: mechanistic interpretability, feature attribution.",
+      "topics": ["interpretability", "explainable-ai", "mechanistic-interpretability"],
+      "job_patterns": ["interpretability", "explainab", "\\bxai\\b"]
+    },
+    {
+      "id": "reinforcement-learning",
+      "name": "Reinforcement learning",
+      "area": "Model engineering",
+      "about": "Agents that learn from reward: environments, policy optimisation, simulation.",
+      "topics": ["reinforcement-learning", "deep-reinforcement-learning"],
+      "job_patterns": ["reinforcement learning", "\\brl\\b"]
+    },
+    {
+      "id": "mlops",
+      "name": "MLOps and ML platforms",
+      "area": "Data and platform",
+      "about": "Shipping and operating models: pipelines, experiment tracking, deployment, monitoring.",
+      "topics": ["mlops", "experiment-tracking", "feature-store", "model-deployment"],
+      "job_patterns": ["\\bmlops\\b", "ml (platform|infrastructure|infra|pipelines?)", "model deployment", "\\bkubeflow\\b", "\\bmlflow\\b", "feature stores?"]
+    },
+    {
+      "id": "data-for-ai",
+      "name": "Data pipelines for AI",
+      "area": "Data and platform",
+      "about": "Getting data ready for models: document parsing, OCR, labelling, synthetic data, dataset curation.",
+      "topics": ["document-parsing", "data-labeling", "synthetic-data", "ocr"],
+      "job_patterns": ["data pipelines?", "\\betl\\b", "data label+ing", "synthetic data", "document (parsing|processing|understanding)", "\\bocr\\b"]
+    },
+    {
+      "id": "classical-ml",
+      "name": "Classical machine learning",
+      "area": "Data and platform",
+      "about": "Tabular models, gradient boosting, feature engineering, AutoML, model selection.",
+      "topics": ["gradient-boosting", "automl", "tabular-data", "scikit-learn"],
+      "job_patterns": ["machine learning", "\\bxgboost\\b", "scikit[- ]learn", "\\bsklearn\\b"]
+    },
+    {
+      "id": "time-series",
+      "name": "Time series and forecasting",
+      "area": "Data and platform",
+      "about": "Forecasting, anomaly detection and time-series foundation models.",
+      "topics": ["time-series", "forecasting", "anomaly-detection"],
+      "job_patterns": ["time[- ]series", "forecasting", "anomaly detection"]
+    },
+    {
+      "id": "nlp",
+      "name": "Classic NLP and information extraction",
+      "area": "Modalities",
+      "about": "Text classification, entity recognition, information extraction, search over text.",
+      "topics": ["information-extraction", "named-entity-recognition", "text-classification", "nlp"],
+      "job_patterns": ["\\bnlp\\b", "natural language processing", "information extraction", "entity (recognition|extraction)"]
+    },
+    {
+      "id": "computer-vision",
+      "name": "Computer vision",
+      "area": "Modalities",
+      "about": "Detection, segmentation, tracking and image understanding.",
+      "topics": ["computer-vision", "object-detection", "image-segmentation"],
+      "job_patterns": ["computer vision", "object detection", "\\bsegmentation\\b", "image (recognition|processing)"]
+    },
+    {
+      "id": "speech-audio",
+      "name": "Speech and voice AI",
+      "area": "Modalities",
+      "about": "Speech recognition, text to speech and real-time voice agents.",
+      "topics": ["speech-recognition", "text-to-speech", "voice-ai"],
+      "job_patterns": ["speech[- ](recognition|to[- ]text|synthesis)", "text[- ]to[- ]speech", "\\b(asr|tts)\\b", "voice (ai|agents?|assistants?)"]
+    },
+    {
+      "id": "multimodal",
+      "name": "Multimodal and vision-language models",
+      "area": "Modalities",
+      "about": "Models that combine text, images, audio or video.",
+      "topics": ["multimodal", "vision-language-model", "vlm"],
+      "job_patterns": ["multi[- ]?modal", "vision[- ]language", "\\bvlms?\\b"]
+    },
+    {
+      "id": "generative-media",
+      "name": "Image and video generation",
+      "area": "Modalities",
+      "about": "Diffusion models and pipelines for generating images, video and audio.",
+      "topics": ["stable-diffusion", "diffusion-models", "text-to-image", "text-to-video"],
+      "job_patterns": ["\\bdiffusion\\b", "text[- ]to[- ](image|video)", "(image|video) generation", "generative (media|video|image)"]
+    },
+    {
+      "id": "ai-coding-tools",
+      "name": "AI coding tools",
+      "area": "Applied AI",
+      "about": "Coding agents and assistants: code search, editing, sandboxed execution, review.",
+      "topics": ["coding-agent", "ai-coding", "code-generation", "ai-coding-assistant"],
+      "job_patterns": ["coding (agent|assistant)s?", "code generation", "ai[- ](assisted|powered) (coding|development)"]
+    }
+  ],
+  "radar_topics": ["llm", "ai-agents", "generative-ai", "machine-learning", "deep-learning", "ai"],
+  "generic_topics": [
+    "ai", "artificial-intelligence", "llm", "llms", "large-language-models", "large-language-model",
+    "machine-learning", "ml", "deep-learning", "generative-ai", "genai", "gen-ai", "agi",
+    "python", "python3", "typescript", "javascript", "rust", "go", "golang", "java", "cpp", "nodejs",
+    "react", "nextjs", "docker", "kubernetes", "pytorch", "tensorflow",
+    "openai", "anthropic", "claude", "claude-code", "claude-ai", "chatgpt", "gpt", "gpt-4", "gemini",
+    "ollama", "deepseek", "llama", "mistral", "huggingface", "langchain", "copilot",
+    "open-source", "opensource", "self-hosted", "cli", "api", "sdk", "framework", "library", "tool",
+    "tools", "app", "desktop", "web", "ui", "webui", "chatbot", "chat", "assistant", "automation",
+    "productivity", "hacktoberfest", "awesome", "awesome-list", "tutorial", "education", "research",
+    "linux", "macos", "windows", "android", "ios", "developer-tools", "devtools", "vscode", "ide",
+    "terminal", "tui", "agent", "codex", "cursor", "windsurf", "plugin", "extension", "browser",
+    "local", "free", "opensource-ai", "ai-tools", "llm-tools"
+  ]
+}

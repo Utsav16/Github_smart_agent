@@ -1,0 +1,14 @@
+# Secrets. Never commit.
+.env
+
+# Local environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Agent output that is not part of this project's source
+workspace/
+runs/
+.scratch/
