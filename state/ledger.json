@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "repo": "browser-use/browser-use",
+      "repo_id": 881458615,
+      "url": "https://github.com/browser-use/browser-use",
+      "sha": "68dd14f0b5203a086dac0f50acee6b3322e4bd7f",
+      "studied_at": "2026-12-21",
+      "skills": [
+        "agents"
+      ],
+      "study_repo": "browser-use-study",
+      "local_path": "workspace/browser-use-study",
+      "extra_skills": [],
+      "lessons": [
+        "An agent can act through one code-execution tool instead of many fixed actions",
+        "Running model code in a separate killable process keeps a hung step from ending the run",
+        "Returning a value by reference from the REPL avoids copying large results through the model",
+        "Reserving the end of the time budget for delivery makes timeouts return results",
+        "Tools can refuse detectable bad output and ask the model to fix it, with a limit on repeats",
+        "Old screenshots and long histories must be pruned or summarised to fit the context window",
+        "Passing secrets by name and redacting values limits exposure but is not a sandbox"
+      ],
+      "published_url": "https://github.com/Utsav16/browser-use-study"
+    }
+  ]
+}

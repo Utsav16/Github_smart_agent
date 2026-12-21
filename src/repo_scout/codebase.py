@@ -97,14 +97,19 @@ def listing(files: Sequence[FileInfo], limit: int = 1500) -> str:
     return "\n".join(rows)
 
 
+_LFS_POINTER = b"version https://git-lfs.github.com/spec/v1"
+
+
 def uses_lfs(root: Path, files: Sequence[FileInfo]) -> bool:
-    """True when any .gitattributes file routes paths through Git LFS."""
+    """True when the checkout holds Git LFS pointer files in place of real content.
+    A .gitattributes rule alone does not count: it may match no file."""
     for info in files:
-        if PurePosixPath(info.path).name != ".gitattributes" or info.binary:
+        if info.binary or info.size > 1024:  # a pointer is three short lines of text
             continue
         try:
-            if "filter=lfs" in (root / info.path).read_text(encoding="utf-8", errors="replace"):
-                return True
+            with (root / info.path).open("rb") as handle:
+                if handle.read(len(_LFS_POINTER)) == _LFS_POINTER:
+                    return True
         except OSError:
             continue
     return False

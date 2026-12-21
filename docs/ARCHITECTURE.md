@@ -155,7 +155,8 @@ is, and that a real token has the permissions needed to push.
 
 ## Known gaps
 
-- No run with real keys has happened yet. That is the next step.
+- Claude has not been called through the API yet. In the first run, Claude wrote the ratings and
+  the notes in an interactive session and they were passed to the pipeline through files.
 - The momentum radar still lists product names and generic words.
 - The job-demand sample leans towards US and remote startup roles.
 - The quality of the study notes is unmeasured. A small set of hand-checked notes would be the

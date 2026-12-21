@@ -53,11 +53,15 @@ def test_banner_states_every_way_the_copy_differs_from_upstream(tmp_path):
     for banner in (banner_markdown(changed), banner_plain(changed)):
         assert "The upstream CI workflows were removed from this copy." in banner
         assert "Files that upstream stores with Git LFS are not included; only their pointers are." in banner
-    (tmp_path / "data").mkdir()
-    (tmp_path / "data" / ".gitattributes").write_text("*.bin filter=lfs diff=lfs merge=lfs -text\n", encoding="utf-8")
-    assert uses_lfs(tmp_path, inventory(tmp_path)) is True
-    (tmp_path / "data" / ".gitattributes").write_text("* text=auto\n", encoding="utf-8")
+    # A rule that matches no file is not a difference: nothing is missing from the copy.
+    (tmp_path / ".gitattributes").write_text("static/*.gif filter=lfs diff=lfs merge=lfs -text\n", encoding="utf-8")
+    (tmp_path / "notes.txt").write_text("version 2 of the notes\n", encoding="utf-8")
     assert uses_lfs(tmp_path, inventory(tmp_path)) is False
+    # A pointer file standing in for the real content is.
+    (tmp_path / "static").mkdir()
+    pointer = "version https://git-lfs.github.com/spec/v1\noid sha256:" + "a" * 64 + "\nsize 12345\n"
+    (tmp_path / "static" / "demo.gif").write_text(pointer, encoding="utf-8", newline="\n")
+    assert uses_lfs(tmp_path, inventory(tmp_path)) is True
 
 
 def test_banner_goes_on_top_of_a_markdown_readme_and_keeps_its_bytes(tmp_path):

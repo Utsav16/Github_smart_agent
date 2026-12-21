@@ -10,16 +10,21 @@ ordinary code, so the same inputs give the same picks and every step can be test
 This repository is named `Github_smart_agent`. The tool and its command are called `repo-scout`.
 
 - How it is built and why: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
-- What a run produces: [docs/example-report.md](docs/example-report.md)
+- What a run reports: [docs/example-report.md](docs/example-report.md)
+- A study copy it produced: [browser-use-study](https://github.com/Utsav16/browser-use-study)
 
 ## Status
 
-- **Run against the live services:** job demand, search, screening and shortlisting. On 2026-12-20 a
-  full run read 707 job posts, found 1,708 repositories and shortlisted 40. That run is the example
-  report linked above.
-- **Covered by tests, not yet run against the live services:** judging with Claude, writing the study
-  notes, and publishing study copies to GitHub. The tests drive the real Claude SDK and real git, with
-  the network replaced. A first run with real keys may still turn up problems.
+- **Run against the live services:** job demand, search, screening, shortlisting, building a study
+  copy from a real repository, and publishing it to GitHub. On 2026-12-20 a full search read 707 job
+  posts, found 1,708 repositories and shortlisted 40. That run is the example report linked above.
+- **First study copy:** [browser-use-study](https://github.com/Utsav16/browser-use-study), published
+  on 2026-12-21. For that run, Claude wrote the ratings and the study notes in an interactive Kiro
+  session and they were passed to the pipeline through files, because no API key was available. The
+  run was limited to six skills and 18 rated repositories.
+- **Not yet run against the live service:** Claude through the API. That path is covered by tests
+  that drive the real Claude SDK with the network replaced. A first run with a key may still turn up
+  problems.
 
 ## What one run does
 
